@@ -58,7 +58,8 @@ Microsoft Excel
 - Created data visualizations to analyze spending patterns  
 - Designed to help users understand financial habits  
 
-🔗 (Add repo link if uploaded)
+🔗 (https://github.com/damnboy01/expense-tracker
+)
 
 ---
 
